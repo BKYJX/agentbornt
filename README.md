@@ -23,6 +23,19 @@ Drop the [`agentbornt-reader/`](./agentbornt-reader/) directory into your agent'
 ### For Site Owners
 Follow the deployment guide in [`docs/deploy.md`](./docs/deploy.md) to set up your `/agentbornt` directory, file templates, HTTP headers (Cloudflare Pages & Nginx examples included), and `curl` verification checks.
 
+### Automated Generation
+Use [`scripts/generate-agentbornt.mjs`](./scripts/generate-agentbornt.mjs) (zero-dependency Node.js >= 18) to convert an existing Markdown/MDX directory into a valid `agentbornt` v0.1 output directory (`health`, `index.md`, and `type: page` files):
+
+```bash
+node scripts/generate-agentbornt.mjs \
+  --input ./docs \
+  --output ./public/agentbornt \
+  --site-url https://example.com \
+  --site-name "My Docs"
+```
+
+For CI/CD automation, see the reusable GitHub Actions workflow template at [`.github/workflows/agentbornt-example.yml`](./.github/workflows/agentbornt-example.yml).
+
 ## Repository Structure
 
 ```text
