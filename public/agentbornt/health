@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "protocol": "agentbornt",
+  "version": "0.1",
+  "index_url": "/agentbornt",
+  "format": "markdown+yaml",
+  "updated_at": "2026-12-29T11:11:49Z"
+}
